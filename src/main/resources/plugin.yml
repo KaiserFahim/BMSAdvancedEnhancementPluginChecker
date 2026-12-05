@@ -1,0 +1,26 @@
+name: BMS_Advanced_Enhancement_Plugin_Checker
+version: 2.3.0
+main: bms.enchantcheck.BMSAdvancedEnhancementPluginChecker
+description: BMS Advanced Enhancement Plugin Checker — vanilla/custom catalogue and
+  safe build previews
+api-version: '26.2'
+depend:
+- AdvancedEnchantments
+- LivingNPC
+commands:
+  engui:
+    aliases:
+    - enchantgui
+    description: Browse enchantments and preview item builds
+  bmsenchantnpc:
+    description: Internal console-only NPC entry
+  bmsenchantaudit:
+    description: Audit enchantment preview rules and item safety
+    permission: bmsenchants.admin
+permissions:
+  bmsenchants.gui:
+    description: Open enchantment menus remotely
+    default: false
+  bmsenchants.admin:
+    description: Audit the enchantment menus
+    default: op

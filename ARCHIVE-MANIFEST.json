@@ -1,0 +1,60 @@
+{
+  "name": "BMS_Advanced_Enhancement_Plugin_Checker",
+  "repo": "BMSAdvancedEnhancementPluginChecker",
+  "version": "2.3.0",
+  "live": true,
+  "artifact": "artifacts/BMS Advanced Enhancement Plugin Checker.jar",
+  "sha256": "6a7cf707f906692130edfcbfa988ce2f9f9fafa53eadfdc8b9b20011ededfda4",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/enchantcheck/BMSAdvancedEnhancementPluginChecker",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\checker\\BMSAdvancedEnhancementPluginChecker.java",
+      "sha256": "992b8d334a64ad2617d50a8fdfbf60021caa35ce155438b17d04f403f36958f0",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_equipment_20261126\\BMSAdvancedEnhancementPluginChecker.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\advanced_enchant_preview_20261126\\BMSAdvancedEnhancementPluginChecker.java"
+      ]
+    },
+    {
+      "class": "bms/enchantcheck/CheckRules",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\checker\\CheckRules.java",
+      "sha256": "5aa2fec0788eb09367481c7b0775364207e57676e98e8b69feff56938489a0a0",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_equipment_20261126\\CheckRules.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_checker_20261126\\CheckRules.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\advanced_enchant_preview_20261126\\CheckRules.java"
+      ]
+    },
+    {
+      "class": "bms/enchantcheck/EquipmentGuide",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_equipment_20261126\\EquipmentGuide.java",
+      "sha256": "2d51e59b1e697cfe1e056b5694cab3886f417efddaa4ebb681062010c77fa04f",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\checker\\EquipmentGuide.java"
+      ]
+    },
+    {
+      "class": "bms/enchantcheck/PreviewPlan",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\checker\\PreviewPlan.java",
+      "sha256": "8910cf3dc1012c8a3e25523ec43d3b9f03f04e680afb9cb1e4497b7abbbd6311",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_equipment_20261126\\PreviewPlan.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\advanced_enchant_preview_20261126\\PreviewPlan.java"
+      ]
+    },
+    {
+      "class": "bms/enchantcheck/VanillaGuide",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\advanced_enchant_preview_20261126\\VanillaGuide.java",
+      "sha256": "fb2235e5bdf89b797658b8c7b507c4a4e8ba19bec802c41b086d10379f169a8f",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\checker\\VanillaGuide.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_equipment_20261126\\VanillaGuide.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
